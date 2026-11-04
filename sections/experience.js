@@ -21,11 +21,16 @@ var ExperienceHTML = `
             <span class="timeline-date">Jul 2025 – Present</span>
             <h3>Software Developer I</h3>
             <h4>SAP Labs India — Bangalore</h4>
-            <p>Developing SAP Datasphere Replication Flow UI — a core enterprise product powering
-               large-scale data replication workflows. Resolved 15+ production issues, reducing
-               resolution time by 30%. Delivered UI feature enhancements and ensured 99.9%
-               feature stability. Automated internal bug monitoring pipeline using Microsoft
-               Power Automate.</p>
+            <p>Took end-to-end ownership of feature delivery and enhancements for SAP Datasphere LSA (Large System Architecture)
+            requirements, driving design through production release.</p>
+            <p>Engineered secondary locking mechanisms for Replication Flow to ensure data integrity and prevent concurrent-access
+            conflicts across distributed replication workflows. </p>
+            <p>Owned AI-related requirements end-to-end, building Agentic AI-driven automation for SNOW ticket management,
+            significantly cutting manual triage and resolution effort.</p>
+            <p>Conducted root-cause analysis (RCA) on 15+ high-impact production incidents, reducing mean time to resolution by
+            30% through cross-functional collaboration with SRE.</p>
+            </p>Conducted comprehensive testing and validation ensuring 99.9% feature stability, and built automated bug
+            monitoring/alerting pipelines using Power Automate for real-time issue tracking.</p>
             <div class="timeline-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">SAP UI5</span>
@@ -33,6 +38,10 @@ var ExperienceHTML = `
               <span class="tag">Cypress</span>
               <span class="tag">SQL</span>
               <span class="tag">Mocha</span>
+              <span class="tag">Agentic AI</span>
+              <span class="tag">MCP</span>
+              <span class="tag">LLM</span>
+              <span class="tag">RAG</span>
             </div>
           </div>
         </div>
